@@ -79,7 +79,7 @@ function unmarkedBox(){let h='';['ch1','ch4','ch5','ch6','ch7','ch8','ch11','ch1
 const BAND={part1:["../assets/part1-intro.jpg","AI가 처음 가게 문 앞에 도착해 안을 들여다보고, 사람이 멀리서 지켜보는 장면"],part2:["../assets/part2-intro.jpg","AI가 비교 카드를 보고, 사람이 선택 근거 카드를 들어 보이는 장면"],part3:["../assets/part3-intro.jpg","AI가 여러 판매 채널의 입구 앞에서 어느 문으로 들어갈지 고르는 장면"],part4:["../assets/part4-intro.jpg","결제 직전에 AI가 멈추고 사람이 승인 버튼을 누르는 장면"]};
 function band(k){const b=BAND[k];return b?`<img class="pband" src="${b[0]}" width="1600" height="533" loading="lazy" decoding="async" alt="${b[1]}">`:''}
 const SLUG={"ilrudugi": "guide", "prologue": "prologue", "epilogue": "epilogue", "biblio": "references", "part1": "part-1", "part2": "part-2", "part3": "part-3", "part4": "part-4", "appA": "appendix-a", "appB": "appendix-b", "appC": "appendix-c", "appD": "appendix-d", "appE": "appendix-e", "ch1": "chapter-1", "ch2": "chapter-2", "ch3": "chapter-3", "ch4": "chapter-4", "ch5": "chapter-5", "ch6": "chapter-6", "ch7": "chapter-7", "ch8": "chapter-8", "ch9": "chapter-9", "ch10": "chapter-10", "ch11": "chapter-11", "ch12": "chapter-12", "ch13": "chapter-13", "ch14": "chapter-14", "ch15": "chapter-15"};function url(id){return ROOT+SLUG[META[id].k]+'/'}
-function show(id,q){if(id!==PAGE){location.href=url(id)+(q?'?q='+encodeURIComponent(q):'');return}
+function show(id,q){if(id!==PAGE){location.href=url(id)+(q?'?hl='+encodeURIComponent(q):'');return}
   cur=id;curQ=q||'';const m=META[id];const p=partOf(id);
   const eb=[p.g?p.g.title.split('. ')[0]:'',p.chap||'',m.label!=='도입'&&p.g&&p.g.type==='part'?m.label:''].filter(Boolean).join(' · ');
   const i=seq.indexOf(id),pv=seq[i-1];let nx=seq[i+1],nxp='';const rk=recKeys();if(rk){const pa=rk.split(','),pi=pa.indexOf(m.k);if(pi>=0&&pi<pa.length-1){nx=kid(pa[pi+1]);nxp=' · '+PATHS[rk]+' 경로'}}
@@ -209,4 +209,4 @@ const side=$('#side');$('#menu').onclick=()=>side.classList.toggle('open');funct
 function isDark(){const t=document.documentElement.dataset.theme;return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches}
 const _inj=injectCss;injectCss=function(){return _inj().replace('var(--sw-img,none)',isDark()?'invert(1) hue-rotate(180deg)':'none')};
 const hk=decodeURIComponent((location.hash.match(/k=([^&]+)/)||[])[1]||'');const hit=META.find(m=>m.k===hk);
-if(PAGE>=0){const qq=new URLSearchParams(location.search).get('q');show(PAGE,qq||'')}else if(hit){location.replace(ROOT+SLUG[hit.k]+'/')}else cover();
+if(PAGE>=0){const qq=new URLSearchParams(location.search).get('hl');show(PAGE,qq||'')}else if(hit){location.replace(ROOT+SLUG[hit.k]+'/')}else cover();
