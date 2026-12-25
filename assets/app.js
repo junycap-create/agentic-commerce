@@ -89,7 +89,7 @@ function show(id,q){if(id!==PAGE){location.href=url(id)+(q?'?hl='+encodeURICompo
   <iframe class="doc" id="fr" title="${m.title}"></iframe>
   <div class="nav"><button class="pv" ${pv===undefined?'disabled':''}><small>이전</small>${pv!==undefined?lab(pv)+' '+META[pv].title:''}</button><button class="nx" ${nx===undefined?'disabled':''}><small>다음${nxp}</small>${nx!==undefined?lab(nx)+' '+META[nx].title:''}</button></div>${m.k==='ch15'?unmarkedBox():''}
   <div class="g-end"><button type="button" class="g-copy">이 장 링크 복사</button><span class="g-hint">링크로 나눠 주세요. 늘 최신판으로 열립니다.</span><a href="${MAILY}" target="_blank" rel="noopener">새 판 알림 받기</a><span class="g-copied" aria-live="polite"></span></div><p class="g-cr">© 2026 이중대·김철환 · 링크 공유 환영 · 무단 전재·배포 금지 · 인용 시 출처 표기 · 합본 v1.87</p>`;
-  const src=document.getElementById('doc'+id).textContent.replace(/<\\\/script/g,'</script');
+  const src=document.getElementById('doccss').innerHTML+document.getElementById('doc'+id).innerHTML;
   const fr=$('#fr');
   fr.addEventListener('load',()=>{const d=fr.contentDocument;fit();[80,300,800,1600,3000].forEach(t=>setTimeout(fit,t));
     try{d.fonts&&d.fonts.ready.then(fit)}catch(e){}
