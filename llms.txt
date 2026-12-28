@@ -2,7 +2,7 @@
 
 > 고객이 고르기 전에, AI가 먼저 후보를 추린다. AI가 후보를 추릴 때 판매자가 준비할 선택 근거를 다룬 공개 집필 원고. 이중대·김철환 지음.
 
-저자: 이중대, 김철환 · 발행: 메시지하우스 · 언어: 한국어 · 판: v1.87 (2026-12-25)
+저자: 이중대, 김철환 · 발행: 메시지하우스 · 언어: 한국어 · 판: v1.88 (2026-12-29)
 
 ## 쪽 목록
 
@@ -20,9 +20,9 @@
 - [7장: 같은 조건을 충족하는 대안들 사이에서, 왜 우리인가](https://agentic.messagehouse.kr/chapter-7/)
 - [3부 도입: 어디서 읽히고, 어디로 거래가 들어오는가](https://agentic.messagehouse.kr/part-3/)
 - [8장: 플랫폼 안에서: 스마트스토어·쿠팡·카카오에서 무엇을 고치는가](https://agentic.messagehouse.kr/chapter-8/)
-- [9장: 쇼핑 질문의 AI 답변은 어느 판매 채널을 출처로 삼는가(가제)](https://agentic.messagehouse.kr/chapter-9/)
-- [10장: AI 답변은 무엇을 출처로 삼아 브랜드를 소개하는가(가제)](https://agentic.messagehouse.kr/chapter-10/)
-- [11장: 플랫폼 밖에서: 자사몰과 외부 AI가 우리를 읽는 곳](https://agentic.messagehouse.kr/chapter-11/)
+- [9장: 플랫폼 밖에서: 자사몰과 공식 채널에서 무엇을 고치는가](https://agentic.messagehouse.kr/chapter-9/)
+- [10장: 쇼핑 질문의 AI 답변은 어느 판매 채널을 출처로 삼는가(가제)](https://agentic.messagehouse.kr/chapter-10/)
+- [11장: AI 답변은 무엇을 출처로 삼아 브랜드를 소개하는가(가제)](https://agentic.messagehouse.kr/chapter-11/)
 - [12장: 에이전트가 들어오는 거래 통로를 준비하라](https://agentic.messagehouse.kr/chapter-12/)
 - [4부 도입: 선택 이후까지 책임진다](https://agentic.messagehouse.kr/part-4/)
 - [13장: 에이전트가 우리를 대신 말할 때, 무엇이 깨지고 어떻게 되돌리는가](https://agentic.messagehouse.kr/chapter-13/)
