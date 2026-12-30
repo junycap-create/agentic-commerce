@@ -88,7 +88,7 @@ function show(id,q){if(id!==PAGE){location.href=url(id)+(q?'?hl='+encodeURICompo
   $('#page').innerHTML=`<div class="dochead"><div class="eb">${eb||'책의 앞'}</div><h1>${m.title}</h1>${band(m.k)}${updBadge(m)}${guideCard(m)}${strip(m.k)}${partCards(m.k)}<hr></div>
   <iframe class="doc" id="fr" title="${m.title}"></iframe>
   <div class="nav"><button class="pv" ${pv===undefined?'disabled':''}><small>이전</small>${pv!==undefined?lab(pv)+' '+META[pv].title:''}</button><button class="nx" ${nx===undefined?'disabled':''}><small>다음${nxp}</small>${nx!==undefined?lab(nx)+' '+META[nx].title:''}</button></div>${m.k==='ch15'?unmarkedBox():''}
-  <div class="g-end"><button type="button" class="g-copy">이 장 링크 복사</button><span class="g-hint">링크로 나눠 주세요. 늘 최신판으로 열립니다.</span><a href="${MAILY}" target="_blank" rel="noopener">새 판 알림 받기</a><span class="g-copied" aria-live="polite"></span></div><p class="g-cr">© 2026 이중대·김철환 · 링크 공유 환영 · 무단 전재·배포 금지 · 인용 시 출처 표기 · 합본 v1.89</p>`;
+  <div class="g-end"><button type="button" class="g-copy">이 장 링크 복사</button><span class="g-hint">링크로 나눠 주세요. 늘 최신판으로 열립니다.</span><a href="${MAILY}" target="_blank" rel="noopener">새 판 알림 받기</a><span class="g-copied" aria-live="polite"></span></div><p class="g-cr">© 2026 이중대·김철환 · 링크 공유 환영 · 무단 전재·배포 금지 · 인용 시 출처 표기 · 합본 v1.90</p>`;
   const src=document.getElementById('doccss').innerHTML+document.getElementById('doc'+id).innerHTML;
   const fr=$('#fr');
   fr.addEventListener('load',()=>{const d=fr.contentDocument;fit();[80,300,800,1600,3000].forEach(t=>setTimeout(fit,t));
@@ -133,25 +133,16 @@ function cover(){
   const go=(k,t)=>`<a href="#" data-go="${K(k)}">${t}</a>`;
   $('#page').innerHTML=`<div class="cover cv">
   <details class="cv-badge"><summary><i aria-hidden="true"></i>공개 집필 중 · 2026.12.30 갱신</summary><div class="cv-chg"><b>이번 판에서 고친 것</b><ul>
-   <li>부록 E의 연표를 88행에서 52행으로 줄이고, 쓰지 않게 된 참고문헌을 뺐다.</li>
-   <li>3-3에 같은 회사의 AI도 새 버전으로 바뀌면 고르는 상품이 달라졌다는 연구를 더했다.</li>
-   <li>개인정보보호위원회가 12월 28일 낸 에이전틱 AI 안내서의 내용을 12-3과 13-3, 부록 D·E에 더했다.</li>
-   <li>책 전체를 처음부터 다시 읽고 고쳤다. 겹치는 설명과 국내 판매자와 관련이 적은 해외 사례를 빼고, 문장을 쉽게 바꿨다.</li>
-   <li>3부의 순서를 바꿨다. 자사몰을 다룬 11장이 9장이 되고, 국내 AI 답변 자료로 쓸 두 장은 10장과 11장이 됐다. 9·10·11장의 주소도 함께 바뀌었다.</li>
-   <li>조사와 보도를 옮긴 문장에 매체나 기관의 이름과 날짜를 적었다. 확인하지 못한 연구는 뺐다.</li>
-   <li>8장의 예시를 책 전체에서 쓰는 가상 상품 TK-05로 통일했다.</li>
-   <li>12장을 네 가지 질문으로 다시 짰다. 결제 규격과 정책 소식은 부록 E로 옮겼다.</li>
-   <li>13장에서 고객의 AI 비서가 연락해 왔을 때의 응대를 13-5로 나눴다.</li>
-   <li>14장과 15장의 표와 용어를 쉬운 말로 바꿨다.</li>
-   <li>부록 A의 용어를 줄이고, 부록 B의 점검표를 장 순서로 다시 놓았다. 부록 D의 시행 상태와 부록 E의 날짜 순서를 바로잡았다.</li>
-   <li>7장에서 TK-05와 대안의 가격과 용량을 잘못 비교한 문장과 도식을 바로잡았다.</li></ul><b>연표에 최근 더한 일</b><ul>
+   <li>첫 화면에 판매자가 먼저 물을 세 질문의 답을 넣었다.</li>
+   <li>1·8·9·12·14장 첫머리에 그 장이 답하는 질문을 적었다.</li>
+   <li>개인정보보호위원회 안내서와 카카오 '하츠', 아임웹–피클 소식을 반영했다(v1.89).</li></ul><b>연표에 최근 더한 일</b><ul>
    <li>2026.12.29 카카오, AI 비서 '하츠' 비공개 시범 서비스 시작</li>
    <li>2026.12.29 아임웹, 피클과 자사몰 연동 계획 발표</li>
    <li>2026.12.28 개인정보보호위원회, 에이전틱 AI 개인정보 처리 안내서 발간</li>
    <li>2026.12.23 아임웹, 오픈AI 닷츠 협력사 참여</li>
    <li>2026.11.30~12.18 고객센터의 AI 대리 상담을 제한한다는 보도가 이어짐</li>
    <li>2026.12.16 아임웹의 카카오 연동 계획 보도</li>
-   <li>2026.11.27 식품·화장품 광고의 AI 가상 전문가 추천 금지 시행</li></ul><a href="#" data-go="${K('appE')}">부록 E 연표 전체 보기</a></div></details>
+   <li>2026.11.27 식품·화장품 광고의 AI 가상 전문가 추천 금지 시행</li></ul><a href="#" data-go="${K('appE')}">부록 E 연표 전체 보기</a> · <a href="https://agentic.messagehouse.kr/updates/">바뀐 기록 모두 보기</a></div></details>
   <div class="cv-hero"><div class="cv-l">
   <p class="cv-hook">고객이 고르기 전에, AI가 먼저 후보를 추린다.</p>
   <h1>AI 에이전틱 커머스 플레이북</h1>
@@ -166,12 +157,13 @@ function cover(){
   <div class="cand a3"><b>B사 미니 포트</b><div class="chips"><span>용량 0.6L</span><span>프리볼트</span></div></div>
   <div class="cand out a4"><b>C사 여행용 포트</b><div class="chips"><span>확인할 근거 없음 · 후보에서 빠짐</span></div></div>
   </figure></div>
+  <h2 class="cv-h">먼저 답하는 세 가지 질문</h2><div class="cv-qa"><h3>에이전틱 커머스란 무엇인가?</h3><p>에이전틱 커머스는 AI 에이전트가 고객을 대신해 상품을 찾고 비교하며, 서비스에 따라 주문까지 이어 가는 쇼핑 방식이다.</p><div class="r">${go('part1','1부 도입')} · ${go('ch2','2장')}</div></div><div class="cv-qa"><h3>판매자는 에이전틱 커머스에 무엇을 준비해야 하나?</h3><p>대표 상품 하나를 정해 누구에게 맞고 누구에게 맞지 않는지부터 적는다. 설명마다 조건과 근거를 붙이고, 판매 채널의 정보를 같은 내용으로 맞춘다. 그다음 AI에 같은 질문을 되풀이해 물어 확인한다.</p><div class="r">${go('ch4','4장')} · ${go('ch5','5장')} · ${go('ch8','8장')} · ${go('ch9','9장')} · ${go('ch14','14장')}</div></div><div class="cv-qa"><h3>AI 쇼핑 에이전트가 우리 상품을 추천하게 하려면 판매자는 무엇을 해야 하나?</h3><p>추천을 보장하는 방법은 확인되지 않았다. 고객의 조건과 맞춰 볼 수 있게 치수와 사용 제한, 가격과 배송 조건을 글로 정확히 적는 일부터 한다.</p><div class="r">${go('ch3','3장')} · ${go('ch5','5장')} · ${go('ch8','8장')}</div></div>
   <h2 class="cv-h">이미 일어난 일</h2><p class="cv-dn">2027년을 앞둔 국내 시장의 네 가지 변화</p><div class="sig sig4">
   <div class="sc"><span class="k">고객이 움직인다</span><b class="n">3만 4천 → 57만 7천 명</b><p>AI 에이전트 앱 피클의 월간 이용자(2026년 10월→11월)</p><small>아이지에이웍스 모바일인덱스(연합뉴스, 2026.12.3)</small></div>
   <div class="sc"><span class="k">플랫폼이 선을 긋는다</span><p>쿠팡은 서면 승인 없는 외부 AI의 접근을 막았고, 네이버는 피클을 통한 로그인 연동을 제한했다. G마켓은 오픈AI의 에이전트 닷츠가 쇼핑할 수 있는 환경을 열었다.</p><small>각 사 공지·보도(2026.11~12)</small></div>
   <div class="sc"><span class="k">제도가 따라온다</span><p>과학기술정보통신부는 12월 17일 사업자 간 자율 협력을 앞세워 가이드라인을 마련하겠다는 방향을 냈다. 금융위원회는 에이전트 결제 실증을 준비하고 있다.</p><small>과학기술정보통신부 보도자료(2026.12.17), 금융위원회 보도자료(2026.12.1)</small></div>
   <div class="sc lim"><span class="k">그러나 아직 초기다</span><b class="n">74.0%</b><p>편리해져도 결제 버튼은 사람이 직접 눌러야 한다는 응답</p><small>엠브레인 트렌드모니터(2026.8, 1,000명)</small></div></div>
-  <p class="cv-src">근거는 국내외 출처 180여 건입니다. 회사 발표와 언론 보도, 기자의 체험은 문장마다 구분해 적었습니다. 2024년부터의 변화는 ${go('appE','부록 E')} 연표에서 날짜순으로 볼 수 있습니다.</p>
+  <p class="cv-src">회사 발표와 언론 보도, 기자의 체험은 문장마다 구분해 적었습니다. 2024년부터의 변화는 ${go('appE','부록 E')} 연표에서 날짜순으로 볼 수 있습니다.</p>
   <h2 class="cv-h">읽고 나면 손에 남는 것</h2>
   <div class="cv-gets"><div class="th"><div class="t">선택 근거표 한 장 (7칸)</div><div class="g7"><a href="#" data-go="${K('ch4')}" title="① 고객 상황 — 4장에서 채운다">① 고객 상황<em>4장</em></a><a href="#" data-go="${K('ch4')}" title="② 필수 조건 — 4장에서 채운다">② 필수 조건<em>4장</em></a><a href="#" data-go="${K('ch7')}" title="③ 선택 이유 — 7장에서 채운다">③ 선택 이유<em>7장</em></a><a href="#" data-go="${K('ch5')}" title="④ 근거·조건 — 5·6장에서 채운다">④ 근거·조건<em>5·6장</em></a><a href="#" data-go="${K('ch5')}" title="⑤ 구매 조건 — 5·8·9장에서 채운다">⑤ 구매 조건<em>5·8·9장</em></a><a href="#" data-go="${K('ch8')}" title="⑥ 채널 위치 — 8·9·12장에서 채운다">⑥ 채널 위치<em>8·9·12장</em></a><a href="#" data-go="${K('ch14')}" title="⑦ 관찰·수정 — 14장에서 채운다">⑦ 관찰·수정<em>14장</em></a></div><small>양식은 ${go('appB','부록 B')}</small></div>
   <div class="th"><div class="t">90일 실행 계획</div><div class="bar"><div>1~30일<br>고치기 전의 답 남기기·표 초안</div><div>31~60일<br>채널 하나 고치기</div><div>61~90일<br>다시 묻고 확인하기</div></div><small>계획표는 ${go('ch15','15장')}</small></div></div>
@@ -192,8 +184,8 @@ function cover(){
   <div class="au"><img class="ph" src="${ROOT}assets/img2.jpg" alt="김철환"><div><b>김철환</b><span>적정마케팅연구소 대표</span><p>26년 차 마케터다. 마케터의 관점에서 GEO에 접근하고, AI 답변 속 브랜드 노출을 측정하는 솔루션 브레인드를 개발해 서비스하고 있다.</p>
   <details><summary>경력·저서</summary><dl><dt>경력</dt><dd>적정마케팅연구소 대표, 한국금융연수원 겸임교수, 전 블로터 사업본부장, 전 금강기획 뉴미디어 스태프</dd><dt>저서</dt><dd>『소셜커머스』(블로터앤미디어, 2011), 『페이스북 장사의 신』(블로터앤미디어, 2014), 역서 『B2B 소셜미디어 마케팅』(2012)</dd></dl><a class="site" href="https://segama.co.kr" target="_blank" rel="noopener">segama.co.kr ↗</a> <a class="site" href="https://braind.pro" target="_blank" rel="noopener">braind.pro ↗</a></details></div></div></div>
   <div class="notify"><div><b>새 판 알림 받기</b><p>원고가 크게 바뀔 때 메일로 알려 드립니다. 메시지하우스 뉴스레터(메일리)로 발송되며 언제든 해지할 수 있습니다.</p></div><a class="btn" href="https://maily.so/messagehouse/form?src=agentic-commerce-book&amp;nickname=off" target="_blank" rel="noopener">새 판 알림 받기 ↗</a></div>
-  <div class="cv-foot"><dl><dt>이 판</dt><dd>v1.89 · 2026년 12월 29일. 출간 전까지 판을 거듭해 고쳐 씁니다. 수치와 사례는 각 확인일 기준입니다.</dd><dt>읽는 법</dt><dd>'가상 예시'라고 표시한 장면은 이해를 돕기 위해 만든 예입니다. 아직 쓰지 않은 자리는 「업데이트 예정」으로 표시했습니다.</dd><dt>공유와 인용</dt><dd>링크 공유는 환영합니다. 원고를 옮겨 싣거나 배포하려면 저자의 서면 동의가 필요합니다. 인용할 때는 책 제목, 판 번호, 주소를 밝혀 주세요. 틀린 곳이나 의견은 <a href="mailto:jlee@messagehouse.kr">jlee@messagehouse.kr</a>로 보내 주시면 다음 판에 반영합니다.</dd></dl>
-  <p class="cv-stat">© 2026 이중대·김철환 · 4부 ${chs}장 · 부록 5편 · 참고문헌 186건</p></div>
+  <div class="cv-foot"><dl><dt>이 판</dt><dd>v1.90 · 2026년 12월 29일. 출간 전까지 판을 거듭해 고쳐 씁니다. 수치와 사례는 각 확인일 기준입니다.</dd><dt>읽는 법</dt><dd>'가상 예시'라고 표시한 장면은 이해를 돕기 위해 만든 예입니다. 아직 쓰지 않은 자리는 「업데이트 예정」으로 표시했습니다.</dd><dt>공유와 인용</dt><dd>링크 공유는 환영합니다. 원고를 옮겨 싣거나 배포하려면 저자의 서면 동의가 필요합니다. 인용할 때는 책 제목, 판 번호, 주소를 밝혀 주세요. 틀린 곳이나 의견은 <a href="mailto:jlee@messagehouse.kr">jlee@messagehouse.kr</a>로 보내 주시면 다음 판에 반영합니다.</dd></dl>
+  <p class="cv-stat">© 2026 이중대·김철환 · 4부 ${chs}장 · 부록 5편 · 참고문헌</p></div>
   <div class="cv-mbar"><a class="cvb p" href="#" data-go="${K('prologue')}">읽기 시작</a><a class="cvb s" href="https://maily.so/messagehouse/form?src=agentic-commerce-book&amp;nickname=off" target="_blank" rel="noopener">새 판 알림 받기</a></div></div>`;
   document.querySelectorAll('.cover [data-go]').forEach(a=>a.onclick=e=>{e.preventDefault();show(+a.dataset.go)});
   document.querySelectorAll('.cover [data-scroll]').forEach(a=>a.onclick=e=>{e.preventDefault();const el=document.getElementById(a.dataset.scroll);el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});if(el.tagName==='DETAILS')el.open=true;const f=el.querySelector('input');f&&f.focus({preventScroll:true})});
